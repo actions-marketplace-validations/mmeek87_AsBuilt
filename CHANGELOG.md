@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.1 (December 16, 2026)
+
+- The workflow templates ask for less access: `actions: read` is no longer included by default. AsBuilt works the same without it; it just can't use "worked on an earlier run" as evidence, and says so. To turn that on, add `actions: read` to the workflow's permissions (see the guide).
+
 ## 1.6.0 (November 30, 2026)
 
 ### Start with AsBuilt: what you asked for, next to what got built

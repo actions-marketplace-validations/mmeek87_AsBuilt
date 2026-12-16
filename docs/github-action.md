@@ -54,7 +54,7 @@ Each run then reports your plan: _"Your plan: 8 of 12 features planned for now a
 - **Plan changes are listed.** When a pull request removes a planned feature, moves one to later, drops it, changes a promise, or removes or changes a check, the comment says so in plain words, so what "done" means never changes quietly.
 - **Before there's anything to open**, `url: plan` reports on the plan alone.
 
-AsBuilt remembers what worked on earlier runs of your main code (never a pull request branch), saved with each run as **asbuilt-history** for 30 days. It needs `actions: read` in the workflow's permissions (the examples include it); without it, AsBuilt still runs and says what it couldn't use. The same memory adds "newly proven" and "newly broken" to the comment and the status report.
+AsBuilt remembers what worked on earlier runs of your main code (never a pull request branch), saved with each run as **asbuilt-history** for 30 days. It's off by default: to turn it on, add `actions: read` under `permissions:` in your AsBuilt workflow. Without it, AsBuilt still runs and says what it couldn't use. The same memory adds "newly proven" and "newly broken" to the comment and the status report.
 
 Measured: in the plan evaluation (`pnpm eval:plan`), 45 planned features across 9 builds, including broken features on shared pages, renamed headings and features removed after working: 0 broken features shown as Not built yet, 0 false passes. See [EVALS.md](../EVALS.md#plan-evaluation).
 
